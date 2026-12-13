@@ -166,3 +166,35 @@ Conversely, the claim fails if wobble-aware design compute appears from the exis
 - [QCE-Quantum-Cricking-Ebola](https://github.com/ericrenone/QCE-Quantum-Cricking-Ebola)
 - [Filoviral Therapeutics via Quantum-Aware Computation: A SOTA Comparison](https://github.com/ericrenone/Filoviral-Therapeutics-via-Quantum-Aware-Computation-A-SOTA-Comparison-Critical-Analysis)
 - [FILOVIRUS-ESCAPE-RESISTANCE-CEPI-PROPOSAL](https://github.com/ericrenone/FILOVIRUS-ESCAPE-RESISTANCE-CEPI-PROPOSAL)
+
+---
+
+
+# ERI Labs: Bundibugyo Ebola Timeline
+
+**ERI Labs** · Emergent Reality Intelligence · Jersey City, NJ · December 13, 2026
+
+Public record of ERI Labs' dated work on the 2026 Bundibugyo outbreak, day counts from the May 15 declaration.
+
+| Date | Day | Publication | The call |
+|---|---|---|---|
+| May 22 | +7 | [CRICKING-EBOLA](https://github.com/ericrenone/CRICKING-EBOLA) | Codon-boundary framework for filoviruses, one week after declaration |
+| Jun 7 | +23 | [QCE-Quantum-Cricking-Ebola](https://github.com/ericrenone/QCE-Quantum-Cricking-Ebola) · [SOTA Comparison](https://github.com/ericrenone/Filoviral-Therapeutics-via-Quantum-Aware-Computation-A-SOTA-Comparison-Critical-Analysis) | Pair-tensor silicon thesis; critical analysis of its own claims |
+| Jun 8 | +24 | [When a Satellite Can Predict a Pandemic](https://github.com/ericrenone/When-a-Satellite-Can-Predict-a-Pandemic-Who-Gets-to-Look) · [AI-HEALTH-OLIGOPOLY](https://github.com/ericrenone/AI-Censorship-in-Health-Bio-Research) | Surveillance exists; access is the constraint |
+| Jun 12 | +28 | [EBOLA-HORIZON](https://github.com/ericrenone/EBOLA-HORIZON) · [THE-QUANTUM-HORIZON](https://github.com/ericrenone/THE-QUANTUM-HORIZON-AI-EBOLA-AND-THE-FUTURE-OF-PANDEMIC-PREDICTION) | Prediction framework; codon-level divergence as escape mechanism |
+| Jun 13 | +29 | [WOBBLE-HORIZON](https://github.com/ericrenone/WOBBLE-HORIZON) · [BUNDIBUGYO-EBOLA-CURE](https://github.com/ericrenone/BUNDIBUGYO-EBOLA-CURE) · [THE-THRESHOLD-MOMENT](https://github.com/ericrenone/THE-THRESHOLD-MOMENT-WHERE-SEEING-TOO-MUCH-MAKES-YOU-BLIND) | Wobble layer as architecture of escape |
+| Jun 14 | +30 | [CEPI Proposal](https://github.com/ericrenone/FILOVIRUS-ESCAPE-RESISTANCE-CEPI-PROPOSAL) | Codon-architecture platform for pan-Ebola vaccines |
+| Jun 19–21 | +35–37 | [Epistemic Containment](https://github.com/ericrenone/Epistemic-Containment) · [Comparative Analysis](https://github.com/ericrenone/COMPARATIVE-ANALYSIS-Current-Ebola-Approaches-vs.-Novel-Codon-Aware-Thermodynamic-Substrate-Strategy) · [Spillover Dynamics](https://github.com/ericrenone/International-Spillover-Dynamics-Bundibugyo-Ebola-at-the-Global-Threshold) | Gatekeeping made the outbreak undetectable; spillover before control |
+| Jul 1 · Jul 13 | +47 · +59 | [EBOLA-MARBURG-JULY-1](https://github.com/ericrenone/EBOLA-MARBURG-JULY-1-2026) · [JULY-13](https://github.com/ericrenone/EBOLA-MARBURG-JULY-13-2026) | Dual filovirus convergence — the year's biggest miss |
+| Jul 15 | +61 | [THE WOBBLE LAYER](https://github.com/ericrenone/BUNDIBUGYO-EBOLA-JULY-15-2026) | Mutation story secondary to the institutional one |
+| Jul 21 | +67 | [Institutional Status Report](https://github.com/ericrenone/BUNDIBUGYO-EBOLA-OUTBREAK-INSTITUTIONAL-STATUS-REPORT-July-21-2026) | 2,344 cases, 930 deaths; within ~4% of official tally |
+| Aug 1 | +78 | [The Breaking Point](https://github.com/ericrenone/The-Breaking-Point-August-2026) · [False Belief Ecosystem](https://github.com/ericrenone/The-Ebola-False-Belief-Ecosystem-August-2026) | Institutional collapse dynamics; belief saturation 60–80% |
+| Aug 7 | +84 | [Analysis Update](https://github.com/ericrenone/BUNDIBUGYO-EBOLA-OUTBREAK-AUGUST-7-2026-ANALYSIS-UPDATE) | Scenario B; hazard pay is a trust investment |
+| Aug 10 | +87 | [Timeline Collapse](https://github.com/ericrenone/Ebola-August-2026-Predictions) | February start confirmed; detection gap quantified |
+| Aug 24 | +101 | [THE TRUST MATH](https://github.com/ericrenone/THE-TRUST-MATH-Why-Some-Places-Stop-Diseases-and-Others-Can-t) · [RITM PCR Analysis](https://github.com/ericrenone/RITM-Practical-Laboratory-Implementation-August-2026) | Trust, not the virus, explains Uganda vs DRC |
+| Sep 25 | +133 | [SPLIT-TRAJECTORY](https://github.com/ericrenone/SPLIT-TRAJECTORY-Why-Ituri-Is-Bending-and-North-Kivu-Is-Breaking) | Two curves, one virus; provincial resolution required |
+| Oct 7 | +145 | [Where Things Stand](https://github.com/ericrenone/The-2026-Ebola-Outbreak-Where-Things-Stand) | Comprehensive guide; three indicators to watch |
+| Oct 29 | +167 | [Ebola Is a Business](https://github.com/ericrenone/Ebola-Is-a-Business) · [October Guide](https://github.com/ericrenone/The-October-2026-Ebola-Outbreak) | The money map, best practices, scorecard; Containment Chain |
+| Dec 13 | +212 | [Ebola Is a Compute Problem](https://github.com/ericrenone) · True Wobble-Aware Therapy | Compute thesis unified: sensing, counting, tracing, reconciling, designing |
+
+**Arc:** institutional analysis outperformed virological analysis. Every call on trust, payment, access and community behaviour broadly held; every call on viral mechanism failed or remains unverified. The framework works best when it predicts institutions, not the virus.
